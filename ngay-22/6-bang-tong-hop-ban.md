@@ -1,25 +1,20 @@
 # 6 · Bảng tổng hợp ngắn của cả bàn
 
-> Điền theo [Bài tập 2](../docs/06-table-pattern.md). Cả bàn chốt chung hai phần: **A** tổng hợp theo ngành, **B** kết luận bốn câu hỏi rút ra từ phần A. **Mỗi người** chép cả hai phần vào file này trong repo của mình.
-
-- Bàn số: <!-- Điền -->
-- Thành viên và ngành: <!-- Điền: Họ tên — ngành; Họ tên — ngành; … -->
+- Bàn số: Nhóm 2 người (không có số bàn)
+- Thành viên và ngành: Trần Trung Kiên — Y tế / symptom checker / health assistant; Đào Ngọc Hân — Media / news / social / political assistant
 
 ## A · Tổng hợp theo ngành
 
-Mỗi ngành trong bàn một dòng; hai người cùng ngành thì gộp chung một dòng. Thêm hoặc xóa dòng cho vừa số ngành.
-
 | Ngành | Mức độ high stakes | Harm hay lặp lại | Layer hay bắt đầu lỗi | Human in the loop hoặc guardrail |
 |---|---|---|---|---|
-| <!-- Điền: ngành (người mang) --> | <!-- Điền: Snapshot dòng 2 --> | <!-- Điền: harm lens trong case đã làm --> | <!-- Điền: Harm Map trường 4, ghi rõ nếu là giả thuyết --> | <!-- Điền: Snapshot dòng 4 --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
+| Y tế / symptom checker / health assistant (Trần Trung Kiên) | Cao — AI tham gia phân tầng rủi ro, phân bổ nguồn lực chăm sóc và phân luồng cấp cứu, tác động trực tiếp tới sức khỏe và tính mạng; người bệnh khó biết cơ chế chấm điểm bên trong để phản đối kịp thời | Opportunity loss · Equity / unfairness · Health risk | Giả thuyết: Model (hàm mục tiêu và dữ liệu huấn luyện dùng chi phí y tế làm biến đại diện cho mức độ bệnh tật) | Cao — Bác sĩ, điều dưỡng hoặc nhân viên y tế có chuyên môn kiểm tra khuyến nghị phân tầng rủi ro và cảnh báo lâm sàng trước khi quyết định điều trị, từ chối hỗ trợ hoặc phân luồng, có đủ bệnh sử và quyền bác bỏ kết quả AI |
+| Media / news / social / political assistant (Đào Ngọc Hân) | Cao — AI trực tiếp quyết định hiển thị, khuếch đại, tóm tắt hoặc gỡ nội dung; tác động tới quyền tiếp cận thông tin chính xác, quyền bầu cử, tự do ngôn luận và danh dự cá nhân trên diện rộng, người bị ảnh hưởng khó nhận biết và khó đính chính kịp thời | Misinformation (thông tin sai lệch) · Dignity loss / Reputational harm (tổn hại danh dự, uy tín của cá nhân và cơ quan báo chí) · Opportunity loss (nguy cơ mất cơ hội thực hiện quyền bầu cử đúng thông tin) | Giả thuyết: System message và grounding · Safety system · Giao diện (UX) (tất cả đều là giả thuyết suy từ mô tả đầu ra trong nguồn) | Cao — Biên tập viên/nhà báo duyệt trước khi xuất bản bản tóm tắt tin tức và bộ câu trả lời bầu cử; kiểm duyệt viên / nhóm Trust & Safety duyệt khi AI gắn cờ chủ đề nhạy cảm, độ tin cậy thấp hoặc khi có khiếu nại, có đủ ngữ cảnh và quyền gạt kết quả AI |
 
 ## B · Bốn câu hỏi
 
 | Câu hỏi | Kết luận của bàn | Case dẫn chứng |
 |---|---|---|
-| Ngành nào high stakes hơn? | <!-- Điền --> | <!-- Điền: tên case (người — ngành) --> |
-| Harm nào hay lặp lại? | <!-- Điền --> | <!-- Điền --> |
-| Layer nào hay bắt đầu lỗi? | <!-- Điền --> | <!-- Điền --> |
-| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | <!-- Điền --> | <!-- Điền --> |
+| Ngành nào high stakes hơn? | Cả hai ngành đều ở mức Cao nhưng khác chiều tác động: Y tế có mức high stakes trực tiếp hơn ở cấp cá nhân vì quyết định phân bổ chăm sóc và cấp cứu ảnh hưởng thẳng đến sức khỏe, tính mạng và khó đảo ngược nếu sai; Media / political assistant có mức high stakes lớn ở phạm vi xã hội khi thông tin bầu cử sai lệch và tổn hại danh dự lan rộng nhanh, khó đính chính kịp | Thuật toán dự báo rủi ro y tế Obermeyer 2019 (Trần Trung Kiên — Y tế); Microsoft Bing Chat (Copilot) tạo thông tin sai lệch về bầu cử tại Đức và Thụy Sĩ, 2023 (Đào Ngọc Hân — Media / news / social / political assistant) |
+| Harm nào hay lặp lại? | Opportunity loss (mất cơ hội tiếp cận chăm sóc hoặc thực hiện quyền bầu cử đúng thông tin) xuất hiện ở cả hai ngành; song song là các tổn hại đặc thù lặp lại gồm Health risk / Equity ở Y tế và Misinformation · Dignity loss / Reputational harm ở Media | Thuật toán dự báo rủi ro y tế Obermeyer 2019 (Trần Trung Kiên — Y tế); Chatbot Tessa của NEDA, 2023 (Trần Trung Kiên — Y tế); Microsoft Bing Chat (Copilot) tạo thông tin sai lệch về bầu cử tại Đức và Thụy Sĩ, 2023 (Đào Ngọc Hân — Media) |
+| Layer nào hay bắt đầu lỗi? | Các nguồn công khai không công bố kiến trúc nội bộ nên toàn bộ nhận định ở hai ngành đều là giả thuyết: Y tế nghiêng về lớp Model (chọn biến đại diện trong dữ liệu huấn luyện) và Safety system (thiếu chặn/chuyển người), trong khi Media nghiêng về lớp System message và grounding, Safety system và Giao diện (UX) khi tổng hợp nguồn và hiển thị câu trả lời | Thuật toán dự báo rủi ro y tế Obermeyer 2019 (Trần Trung Kiên — Y tế); Chatbot Tessa của NEDA, 2023 (Trần Trung Kiên — Y tế); Microsoft Bing Chat (Copilot) tạo thông tin sai lệch về bầu cử tại Đức và Thụy Sĩ, 2023 (Đào Ngọc Hân — Media) |
+| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | Y tế cần human-in-the-loop tiền kiểm chặt hơn ở khâu phân tầng điều trị và cấp cứu cùng cơ chế chuyển người tức thì vì hậu quả sức khỏe khó sửa; tuy nhiên ở Media cũng không được duyệt hình thức mà cần kiểm tra thực chất (có thời gian và quyền gạt kết quả AI) kết hợp guardrail grounding nguồn chuẩn cho tin tức và chủ đề bầu cử | Thuật toán dự báo rủi ro y tế Obermeyer 2019 (Trần Trung Kiên — Y tế); Chatbot Tessa của NEDA, 2023 (Trần Trung Kiên — Y tế); CNET dùng công cụ AI nội bộ viết 77 bài tài chính cá nhân, 2023 (Đào Ngọc Hân — Media); Microsoft Bing Chat (Copilot) tạo thông tin sai lệch về bầu cử tại Đức và Thụy Sĩ, 2023 (Đào Ngọc Hân — Media) |
