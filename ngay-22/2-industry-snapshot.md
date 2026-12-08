@@ -1,10 +1,8 @@
 # 2 · Industry Risk Snapshot
 
-> Điền theo [Bước 1–2](../docs/03-industry-snapshot.md). Ngành ghi ở mục 1 của [README](../README.md). Mỗi dòng có **đánh giá** và **lý do**.
-
 | Nội dung | Đánh giá của tôi và lý do |
 |---|---|
-| 1. Những tác hại chính có thể xảy ra | <!-- Điền: nhóm người hoặc đối tượng bị ảnh hưởng + loại tổn hại --> |
-| 2. Mức độ high stakes | <!-- Điền: Thấp / Trung bình / Cao + vì sao --> |
-| 3. Dữ liệu nhạy cảm có thể được sử dụng | <!-- Điền: các loại dữ liệu nhạy cảm, không ghi dữ liệu thật --> |
-| 4. Nhu cầu human review | <!-- Điền: mức độ cần review, ai review, review ở thời điểm nào --> |
+| 1. Những tác hại chính có thể xảy ra | **Bệnh nhân và người tìm kiếm thông tin sức khỏe:** có thể bị chẩn đoán sai, chậm trễ cấp cứu, nhận lời khuyên gây hại (như nhịn ăn, tự dùng thuốc sai) hoặc bị gạt khỏi chương trình chăm sóc tăng cường do thuật toán thiên lệch.<br>**Người thân, người chăm sóc và bác sĩ/điều dưỡng (kể cả khi không trực tiếp tương tác chatbot):** chịu gánh nặng từ cảnh báo giả (alert fatigue), hoặc phải xử lý biến chứng nặng hơn do bệnh nhân tin theo hướng dẫn sai của AI trước khi đến viện. |
+| 2. Mức độ high stakes | **Cao.** Hệ thống AI trong y tế tham gia trực tiếp vào sàng lọc triệu chứng, phân loại mức độ khẩn cấp và phân bổ nguồn lực chăm sóc, tác động trực tiếp đến sức khỏe và tính mạng con người. Người bệnh thường không biết cơ chế chấm điểm hay ngưỡng phân loại bên trong hệ thống và ít có khả năng phản đối kịp thời khi tình trạng đang diễn tiến cấp tính. |
+| 3. Dữ liệu nhạy cảm có thể được sử dụng | Hồ sơ bệnh án điện tử, lịch sử khám chữa bệnh, chẩn đoán bệnh lý (kể cả sức khỏe tâm thần), đơn thuốc đang dùng, chỉ số sinh tồn/xét nghiệm, chi phí bảo hiểm y tế, và thông tin nhân khẩu học hoặc sinh trắc học nhận dạng người bệnh. |
+| 4. Nhu cầu human review | **Cao.** Bác sĩ, điều dưỡng hoặc nhân viên y tế có chuyên môn cần kiểm tra lại mọi khuyến nghị phân tầng rủi ro, cảnh báo lâm sàng hoặc tư vấn triệu chứng có dấu hiệu nguy hiểm **trước khi** ra quyết định điều trị, từ chối hỗ trợ hoặc phân luồng bệnh nhân, đồng thời có đủ thông tin bệnh sử và quyền bác bỏ kết quả AI. Với chatbot hướng tới người dân, phải có bộ lọc chuyển ngay sang chuyên viên y tế hoặc tổng đài cấp cứu khi xuất hiện từ khóa khủng hoảng hoặc triệu chứng báo động đỏ. |
