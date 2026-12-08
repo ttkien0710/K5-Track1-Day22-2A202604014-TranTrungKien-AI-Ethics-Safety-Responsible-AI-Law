@@ -1,7 +1,8 @@
 # Nhật ký hỗ trợ AI
 
-Ghi rõ việc AI làm, bạn làm và bạn đã kiểm lại thế nào. Không dùng AI thì thay bảng bằng dòng `Không dùng AI trong bài này.` Xem [hướng dẫn](../docs/07-submission.md#ai-log).
-
 | Việc | AI làm gì? | Bạn làm gì? | Đã kiểm lại và sửa thế nào? |
 |---|---|---|---|
-| <!-- Điền --> | | | |
+| Xác định ngành và tìm nguồn sự cố y tế | Gợi ý từ khóa tìm kiếm tiếng Anh về thiên lệch thuật toán y tế, chatbot hỗ trợ sức khỏe và nghiên cứu kiểm chứng symptom checker | Lựa chọn ngành Y tế, tự lọc 3 sự kiện độc lập và xác định tiêu chí chọn nguồn gốc có số liệu cụ thể | Tự tìm kiếm và mở trực tiếp các trang PubMed, The Guardian, AI Incident Database và BMJ Open để xác nhận sự kiện có thật và không trùng lặp |
+| Tổng hợp số liệu và lập Brief Case | Tổng hợp các thông tin bối cảnh chung từ tóm tắt tìm kiếm và hỗ trợ rà soát định dạng bảng Markdown | Tự đọc nội dung nguồn gốc, tách bạch giữa phần đã xác nhận, nhận định cá nhân và phần chưa có bằng chứng cho từng case | Đối chiếu từng con số với trang nguồn đang mở (17,7% lên 46,5% ở Case 1; 500–1.000 calories/ngày và 4 nhân viên ở Case 2; 200 tình huống, 82,1% so với 23,5%–70,5% ở Case 3), lược bỏ các số liệu không xuất hiện trên trang nguồn mở |
+| Phân tích Industry Snapshot và Harm Map | Giải thích thuật ngữ failure mode, 4 lớp system map và harm lens theo khung lý thuyết | Tự đánh giá mức high stakes, xác định stakeholder gián tiếp, chọn failure mode có căn cứ, đặt giả thuyết layer và chấm Severity–Frequency | Rà soát lại trường 7–10 của cả 3 case, chuyển các trường thiếu số liệu thực tế sang đúng mẫu "Chưa đủ dữ liệu để đánh giá" và ghi rõ lý do ở trường 11 |
+| Hoàn thiện bảng tổng hợp và kiểm tra nộp bài | Hỗ trợ rà soát lỗi cú pháp bảng, ghép định dạng Phần A–B và kiểm tra yêu cầu hình thức trước khi nộp | Tự tổng hợp Phần A từ dữ liệu thành viên trong bàn và đối chiếu 4 câu hỏi Phần B giữa ngành Y tế và Media | Chạy kiểm tra tự động bằng script `kiem_nop_bai.py` và rà soát đối chiếu từng mục theo rubric 100 điểm |
